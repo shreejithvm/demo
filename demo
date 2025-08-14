@@ -1,0 +1,9 @@
+git init
+git config --globel user.name"username"
+git config --globel user.email "emailaddress"
+git config --list (q)
+git add-A/git add index.html ... ... ...(just put space to add multiple files supperation)
+git commit -m "message"
+create a repository in github 
+git remote add "name" "repositorylink"
+git push master
